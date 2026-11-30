@@ -1,0 +1,40 @@
+/*Centering content*/
+body {
+  background-color: #ffdab9;
+  width: 70%;
+  margin: 0 auto;
+  margin-top: 24px;
+  margin-bottom: 40px;
+}
+
+/*Changing color of main heading*/
+h1 {
+  color: #f08080;
+}
+
+/*Changing typeface of paras*/
+p {
+  font-family: sans-serif;
+}
+
+/*Changing paragraph to red*/
+.blueText {
+  color: green;
+}
+
+/*accomplishment Div*/
+#accomp {
+  background-color: #AA4A44;
+  padding: 20px;
+  border-radius: 12px;
+
+}
+/*accomplishment Div Heading to white*/
+#whiteHeading {
+  color: white;
+  font-family: Helvetica;
+}
+/*Making header image fit full width*/
+#myHeader {
+  width: 100%;
+}
